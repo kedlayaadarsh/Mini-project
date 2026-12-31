@@ -246,6 +246,17 @@ describe('dashboard and prescription pages', () => {
     expect(await screen.findByText('No appointments in this view.')).toBeTruthy();
   });
 
+  it('serves the requested reminder and document route aliases', async () => {
+    mocks.patients.mockResolvedValue([]);
+    openAuthenticatedRoute('/reminders');
+    expect(await screen.findByText('No reminders have been created.')).toBeTruthy();
+    cleanup();
+
+    openAuthenticatedRoute('/documents');
+    expect(await screen.findByRole('heading', { name: 'Your documents' })).toBeTruthy();
+    expect(await screen.findAllByRole('heading', { name: 'Medical documents' })).toHaveLength(2);
+  });
+
   it('keeps the authenticated profile menu and logout action available', async () => {
     mocks.dashboard.mockResolvedValue(dashboardSummary);
     openAuthenticatedRoute('/dashboard');

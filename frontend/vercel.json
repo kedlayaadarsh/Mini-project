@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/login", "destination": "/index.html" },
+    { "source": "/register", "destination": "/index.html" },
+    { "source": "/dashboard", "destination": "/index.html" },
+    { "source": "/prescriptions", "destination": "/index.html" },
+    { "source": "/prescriptions/new", "destination": "/index.html" },
+    { "source": "/prescriptions/:prescriptionId", "destination": "/index.html" },
+    { "source": "/appointments", "destination": "/index.html" },
+    { "source": "/medicine-reminders", "destination": "/index.html" },
+    { "source": "/reminders", "destination": "/index.html" },
+    { "source": "/medical-documents", "destination": "/index.html" },
+    { "source": "/documents", "destination": "/index.html" },
+    { "source": "/nearby-healthcare", "destination": "/index.html" },
+    { "source": "/health-records", "destination": "/index.html" },
+    { "source": "/profile", "destination": "/index.html" }
+  ]
+}

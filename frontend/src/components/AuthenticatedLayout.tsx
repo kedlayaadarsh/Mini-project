@@ -37,6 +37,8 @@ function pageTitle(pathname: string): string {
   if (pathname === '/dashboard') return 'Dashboard';
   const item = navigation.find((entry) => entry.to === pathname);
   if (item) return item.label;
+  if (pathname === '/reminders') return 'Medicine reminders';
+  if (pathname === '/documents') return 'Medical documents';
   if (pathname === '/prescriptions/new') return 'Upload prescription';
   if (pathname.startsWith('/prescriptions/')) return 'Prescription details';
   return 'Medi AI';

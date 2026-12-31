@@ -26,4 +26,9 @@ describe('central API client', () => {
 
     expect(authorizationHeader).toBe('Bearer session-token-for-test');
   });
+
+  it('uses the local fallback only during development', () => {
+    const configuredUrl = import.meta.env.VITE_API_BASE_URL?.trim();
+    expect(api.defaults.baseURL).toBe(configuredUrl || (import.meta.env.DEV ? 'http://localhost:8000/api' : ''));
+  });
 });

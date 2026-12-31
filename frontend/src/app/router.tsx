@@ -35,8 +35,10 @@ export function AppRouter() {
         <Route path="/prescriptions/new" element={<NewPrescriptionPage />} />
         <Route path="/prescriptions/:prescriptionId" element={<PrescriptionDetailPage />} />
         <Route path="/medicine-reminders" element={<RemindersPage />} />
+        <Route path="/reminders" element={<RemindersPage />} />
         <Route path="/appointments" element={<AppointmentsPage />} />
         <Route path="/medical-documents" element={<DocumentsPage />} />
+        <Route path="/documents" element={<DocumentsPage />} />
         <Route
           path="/nearby-healthcare"
           element={
