@@ -33,3 +33,19 @@ dist/
 
 # Uploaded development files
 uploads/
+
+# Local medical uploads and private documents
+backend/uploads/
+medical_documents/
+*.medical-upload
+
+# Generated build, test, and AI artifacts
+coverage/
+*.coverage
+htmlcov/
+models/
+model_cache/
+*.pt
+*.pth
+*.onnx
+*.safetensors
